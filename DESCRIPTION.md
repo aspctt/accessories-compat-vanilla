@@ -14,15 +14,19 @@ Wear an elytra and a Totem of Undying in Accessories slots. Accessories Compat: 
 
 ### Elytra, in the cape slot
 
-Flies, wears down and gives its attributes exactly as it would in the chest slot, so you can wear a chestplate at the same time. It is drawn with your own elytra or cape texture, hides your cape, and respects the slot's visibility toggle and cosmetic slots. Elytras from Deeper Darker (boost included), Alex's Mobs Continued, Mekanism, Lil' Wings and several other mods work too, and Elytra Trims' trims, patterns and dyes show on it.
+The elytra flies, wears down and gives its attributes exactly as it would in the chest slot, so you can wear a chestplate at the same time. It is drawn with your own elytra or cape texture and hides your cape, while the slot's visibility toggle and cosmetic slots work as usual. Elytras from Deeper Darker, Alex's Mobs Continued, Mekanism, Lil' Wings and several other mods work too, and Deeper Darker's Soul Elytra keeps its boost. Elytra Trims' trims, patterns and dyes show on it as well.
 
 ### Totem of Undying, in the charm slot
 
-Saves you from death without being held, with the full activation animation, statistics and advancement of a held totem. It is drawn on your chest, and its position can be adjusted in `config/accessoriescompatvanilla-client.json`.
+The totem saves you from death without being held, with the full activation animation, statistics and advancement of a held totem. It is used before a totem in your hand, and Biome Makeover's and Netherite Extras' totems work the same way. It is drawn on your chest, and `config/accessoriescompatvanilla-client.json` can move it or hide it.
 
 ### No Caelus needed
 
-On NeoForge, flight works without Caelus API, and leaves other elytra mods like Do Another Barrel Roll free to decide when a glide starts.
+On NeoForge, flight works without Caelus API and leaves other elytra mods like Do Another Barrel Roll free to decide when a glide starts.
+
+### Not supported
+
+The MinecraftCapes, Wavey Capes and Fabric Waystones integrations of the original mods did not make it over.
 
 ### Requirements
 
