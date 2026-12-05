@@ -10,7 +10,7 @@
 
 Wear an elytra and a Totem of Undying in Accessories slots. Accessories Compat: Vanilla merges Elytra Slot and Charm of Undying into one mod, built directly on the Accessories API, with the same features on NeoForge and Fabric.
 
-<p align="center" style="text-align: center;"><img alt="Accessories Screen" src="https://i.ibb.co/S753T0Jf/Accessories-Compat-Vanilla-Accessories-Screen.png"></p>
+<p align="center" style="text-align: center;"><img alt="Accessories Screen" src="https://cdn.jsdelivr.net/gh/aspctt/accessories-compat-vanilla@main/assets/showcase-accessories-screen.png"></p>
 
 ### Elytra, in the cape slot
 
